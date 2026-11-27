@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/article.css' | relative_url }}">
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>{{ page.title | escape }}</h1>
+        <p>{{ page.description | escape }}</p>
+      </header>
+      {{ content }}
+    </article>
+  </main>
+</body>
+</html>

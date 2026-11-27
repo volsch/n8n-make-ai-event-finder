@@ -1,0 +1,12 @@
+{% assign image_path = include.file | prepend: '/assets/images/' %}
+{% assign image_file = site.static_files | where: 'path', image_path | first %}
+<figure class="screenshot">
+  {%- if image_file %}
+    <a href="{{ image_path | relative_url }}" aria-label="Open full-size screenshot of {{ include.label | escape }}">
+      <img src="{{ image_path | relative_url }}" alt="{{ include.label | escape }}" loading="lazy">
+    </a>
+    <figcaption>{{ include.label | escape }}</figcaption>
+  {%- else %}
+    <figcaption><strong>Screenshot pending.</strong> {{ include.label | escape }}</figcaption>
+  {%- endif %}
+</figure>

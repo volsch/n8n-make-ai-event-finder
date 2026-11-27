@@ -1,0 +1,4 @@
+title: "Building an AI-Powered Event Finder: n8n vs Make with OpenAI"
+markdown: kramdown
+exclude:
+  - README.md

@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #1b2935;
+  background: #f8fafb;
+  line-height: 1.65;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 52rem;
+  padding: clamp(2rem, 7vw, 5rem) clamp(1rem, 5vw, 3rem);
+  margin-inline: auto;
+}
+
+header {
+  border-bottom: 1px solid #c9d6df;
+  padding-bottom: 1.5rem;
+}
+
+header p {
+  color: #405463;
+  font-size: 1.15rem;
+  margin-bottom: 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.15rem, 6vw, 3.5rem);
+  letter-spacing: -0.045em;
+  margin: 0;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 4vw, 1.9rem);
+  margin-top: 2.6rem;
+}
+
+a {
+  color: #15577a;
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 2px solid #15577a;
+  outline-offset: 3px;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.88em;
+  background: #eaf0f4;
+  border-radius: 0.2rem;
+  padding: 0.12em 0.25em;
+  overflow-wrap: anywhere;
+}
+
+pre {
+  overflow-x: auto;
+  background: #eaf0f4;
+  border-radius: 0.45rem;
+  padding: 0.95rem 1.1rem;
+}
+
+pre code {
+  padding: 0;
+  overflow-wrap: normal;
+}
+
+blockquote, .screenshot {
+  margin-inline: 0;
+  padding: 0.8rem 1rem;
+  color: #405463;
+  background: #eef4f7;
+}
+
+blockquote {
+  border-left: 3px solid #557e96;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+.screenshot {
+  border: 1px dashed #8ea5b4;
+  border-radius: 0.45rem;
+  margin-block: 1.25rem;
+}
+
+.screenshot img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
